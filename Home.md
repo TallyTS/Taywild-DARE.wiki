@@ -1,4 +1,4 @@
-# Welcome to The Taywild's DES310 project wiki!
+# Welcome to The Taywild's DARE project wiki!
 This wiki will be updated with documentation about how to make things in the project. If you are struggling with something, check that there is not a page about the feature before asking a programming team member for help!
 
 This project is being developed in **Unity 2022.1.15f1**.
